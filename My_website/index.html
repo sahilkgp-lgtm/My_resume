@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Chhimpa | Data Analyst </title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Link to External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. NAVIGATION BAR -->
+  <header class="navbar" style="background-color: #d2dffd; border-bottom: 1px solid #dbeafe;">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo">
+  <span class="logo-name">Sahil Chhimpa<span class="logo-ext">.data</span></span>
+</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="btn-hire">Hire Me</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-status">
+          <div class="status-dot"></div> Available for Freelance & Full-time
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="highlight">Sahil Chhimpa</span>.<br />
+          Machine Learning & Software Developer.
+        </h1>
+        <p class="hero-desc">
+          Undergraduate at IIT Kharagpur building scalable Machine Learning pipelines, Artificial Neural Networks, and optimized C++/Python applications.
+        </p>
+        
+        <!-- Primary Call To Action Buttons -->
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+
+      <!-- Code Showcase Terminal Graphic -->
+      <div class="terminal-card">
+        <div class="terminal-header">
+          <div class="dot red"></div>
+          <div class="dot yellow"></div>
+          <div class="dot green"></div>
+        </div>
+            <div class="terminal-body">
+                <span class="code-kw">const</span> analyst = {<br />
+                &nbsp;&nbsp;name: <span class="code-str">"Sahil Chhimpa"</span>,<br />
+                &nbsp;&nbsp;role: <span class="code-str">"Data Analyst"</span>,<br />
+                &nbsp;&nbsp;skills: [<span class="code-str">"Python,C++,ANN,CNN,"</span>, <span class="code-str">"SQL"</span>, <span class="code-str">"Power BI"</span>, <span class="code-str">"Pandas"</span>, <span class="code-str">"Excel"</span>],<br />
+                <!-- &nbsp;&nbsp;hardWorker: <span class="code-kw">true</span>,<br /> -->
+                &nbsp;&nbsp;hireable: <span class="code-fn">function</span>() {<br />
+                &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-kw">return</span> <span class="code-kw">this</span>.projectDone;<br />
+                &nbsp;&nbsp;}<br />
+                };
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FEATURED PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// Selected Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-thumb">[ Live Web App Preview ]</div>
+          <div class="project-info">
+            <h3 class="project-title">Freelance Job Platform</h3>
+            <p class="project-desc">An NLP-driven discovery engine processing 4,803+ movies, utilizing CountVectorizer and a 23M-entry Cosine Similarity matrix to rank personalized recommendations with sub-second latency.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">NLP-pipeline</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">CountVectorizer</span>
+            </div>
+            <div class="project-links">
+              <!-- <a href="#" target="_blank">Live Demo ↗</a> -->
+              <a href="https://github.com/sahilkgp-lgtm/Movie_recommander" target="_blank">GitHub Code ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-thumb">[ Embedded / Firmware Demo ]</div>
+          <div class="project-info">
+            <h3 class="project-title">AVR Sensor Data Logger</h3>
+            <p class="project-desc">Bare-metal ATmega328P firmware written in Assembly & C for ultra-low-power environmental telemetry.</p>
+            <div class="project-tags">
+              <span class="tag">C / C++</span>
+              <span class="tag">AVR Assembly</span>
+              <span class="tag">SimulIDE</span>
+              <span class="tag">UART</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank">View Docs ↗</a>
+              <a href="#" target="_blank">GitHub Code ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-thumb">[ High-Speed API Dashboard ]</div>
+          <div class="project-info">
+            <h3 class="project-title">Async Analytics Microservice</h3>
+            <p class="project-desc">High-throughput REST API processing analytical event streams with sub-15ms response latency.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank">Live Demo ↗</a>
+              <a href="#" target="_blank">GitHub Code ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SERVICES & TECH STACK -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"> What I Offer</span>
+        <h2 class="section-title">Services & Technical Skills</h2>
+      </div>
+
+      <div class="skills-services-grid">
+        <!-- Services Column -->
+        <div class="panel-card">
+          <h3 class="panel-title" style="background-color: #dfeaf8; color: #0051ff; border: 1px solid #8495ac; border-radius: 8px; padding: 10px 16px;">Services</h3>
+          
+          <div class="service-item">
+            <h4>Machine Learning & Predictive Analytics</h4>
+            <p>Developing end-to-end ML pipelines, NLP models, and recommendation systems optimized for low-latency ranking and high-dimensional data processing.</p>
+          </div>
+
+          <div class="service-item">
+            <h4>Deep Learning & Neural Networks</h4>
+            <p>Architecting and fine-tuning Neural Networks i.e. Convolutional Neural Networks (CNNs) with PyTorch and TensorFlow for robust image classification, hyperparameter optimization, and activation visualization.</p>
+          </div>
+
+          <div class="service-item">
+            <h4>Scalable Recommendation Engines & Low-Latency Ranking</h4>
+            <p>A content-based NLP recommendation engine processing 4,800+ movies using a 5,000-dimensional Bag-of-Words pipeline and precomputed similarity matrices for low-latency ranking.</p>
+          </div>
+        </div>
+
+        <!-- Skills Column -->
+        <!-- Skills Column -->
+        <div class="panel-card" id="skills">
+          <h3 class="panel-title" style="background-color: #f0f7ff; color: #2563eb; border: 1px solid #dbeafe; border-radius: 8px; padding: 10px 16px;">Tech Stack</h3>
+          
+          <!-- Programming Languages -->
+          <div class="skill-category">
+            <div class="skill-category-title">Programming Languages</div>
+            <div class="skill-badges">
+              <span class="tag">Python</span>
+              <span class="tag">C++</span>
+              <span class="tag">C</span>
+              <span class="tag">SQL</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Libraries & Frameworks -->
+          <div class="skill-category">
+            <div class="skill-category-title">Libraries & Frameworks</div>
+            <div class="skill-badges">
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">Keras</span>
+              <span class="tag">XGBoost</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Seaborn</span>
+              <span class="tag">OpenCV</span>
+            </div>
+          </div>
+
+          <!-- Databases & Tools -->
+          <div class="skill-category">
+            <div class="skill-category-title">Databases & Tools</div>
+            <div class="skill-badges">
+              <span class="tag">MySQL</span>
+              <span class="tag">Git & GitHub</span>
+              <span class="tag">Bash (Linux)</span>
+              <span class="tag">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT & CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Have a Project in Mind?</h2>
+        <p>Whether you're looking for a freelance developer or a full-time engineer, I'm ready to help bring your ideas to life.</p>
+        
+        <div class="cta-buttons">
+          <a href="mailto:sahilchhimpa029@gmail.com" class="btn-primary">👤 Send Email</a>
+          <a href="https://calendly.com" target="_blank" class="btn-secondary">📞 Book a 15-Min Call</a>
+          <a href="resume.pdf" download class="btn-secondary">📄 Download Resume (PDF)</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/sahilkgp-lgtm" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/sahil-chhimpa-078b44324/" target="_blank">LinkedIn</a>
+          <a href="https://www.instagram.com/sahil_chhimpa08/" target="_blank">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Sahil Chhimpa • All rights reserved</p>
+    </div>
+  </footer>
+
+</body>
+</html>
